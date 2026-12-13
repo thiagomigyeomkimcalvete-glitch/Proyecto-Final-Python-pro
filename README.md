@@ -1,2 +1,2 @@
 # Proyecto-Final-Python-pro
-el ultimo proyecto, un bot de Discord hecho junto con una API
+El proyecto se trata de sobre un-Bot de Discord que sus comandos están hechos con unas APIs, el público objetivo de este Bot de Discord es para personas con más de 16 años, las libreria necesaria es la de Discord, uno de los comandos necesarios se llama escribiendo "!Nivel_del_mar(ciudad)" que te dice a cuantos metros está del nivel del mar ahora y a cuantos estaba hace 30 años. Otro comando es "Temperatura_urbana(ciudad)" que te dice la temperatura urbana actual de la ciudad que selecciones y la que tenía antes. El último comando es "Velocidad_del_viento(ciudad)" que te dice la velocidad del viento ahora y antes por culpa del cambio climático.
